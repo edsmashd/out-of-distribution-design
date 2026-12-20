@@ -36,4 +36,4 @@ python tests/test_audit_design.py -v
 
 ## License
 
-MIT — see [LICENSE](LICENSE) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
