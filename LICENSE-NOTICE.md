@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-`out-of-distribution-design` is licensed under the MIT License (see [LICENSE](LICENSE)). It synthesizes original workflows, anti-slop floors, and specialist modules inspired by and adapted from the following open-source and practitioner works (attribution does not imply endorsement):
+`out-of-distribution-design` is licensed under the MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). It synthesizes original workflows, anti-slop floors, and specialist modules inspired by and adapted from the following open-source and practitioner works (attribution does not imply endorsement):
 
 - `web-desaign` (MIT) — Copyright (c) 2026 edsmashd
 - `unslop` (`https://github.com/heydamir/unslop`, CC-BY-4.0) — Damir Sokolovsky (`@heydamir`, `heydamir.design/unslop`)

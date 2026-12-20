@@ -1,7 +1,7 @@
 ---
 name: out-of-distribution-design
 description: "Build out-of-distribution websites, app UIs, design systems, scroll worlds, WebGL/3D scenes, editorial diagrams, and HTML decks that beat generic AI templates. Integrates reference taste extraction, unslop/polish, and real-browser QA. Not for backend-only code."
-license: MIT
+license: MIT + NO CLAUDE License (MITNC-1.0) — see LICENSE
 metadata:
   author: edsmashd
   version: "2.0.0"
